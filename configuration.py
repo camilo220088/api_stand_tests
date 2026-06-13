@@ -1,0 +1,5 @@
+URL_SERVICE =  "https://cnt-ba696a99-0650-4ab0-8f68-0ba14292bea1.containerhub.tripleten-services.com"
+DOC_PATH = "/docs/"
+LOG_MAIN_PATH = "/api/logs/main/"
+CREATE_USER_PATH = "/api/v1/users/"
+PRODUCTS_KITS_PATH = "/api/v1/products/kits/"
